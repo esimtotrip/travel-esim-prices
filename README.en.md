@@ -2,6 +2,8 @@
 
 [Русский](README.md) · [Current data](https://esimtotrip.com/data) · [Destinations](https://esimtotrip.com/countries) · [Research](https://esimtotrip.com/research)
 
+[30 December 2026 snapshot on Zenodo](https://zenodo.org/records/25793458) · [DOI 10.5281/zenodo.25793458](https://doi.org/10.5281/zenodo.25793458)
+
 Each row describes one available travel eSIM sold by eSIMtoTrip. Prices are in Russian rubles before coupons and personal discounts. This is a single retailer’s catalogue. It does not measure the wider market. The dataset excludes orders, customer records and wholesale costs.
 
 | Format | This release | Current feed |
@@ -22,7 +24,9 @@ For daily billing, multiply `price_rub` by a valid number of days. The total in 
 
 ## Citation and reuse
 
-> eSIMtoTrip. [Travel eSIM retail prices by destination](https://esimtotrip.com/data). Include the checked_at date and release version. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> eSIMtoTrip (2026). [Travel eSIM retail prices by destination from eSIMtoTrip](https://esimtotrip.com/data) (Version 2026.12.30-083102) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25793458>
+
+This DOI identifies the 7,343 plans archived on 30 December 2026. For another snapshot, cite its own `checked_at` date and version. [Citation metadata](CITATION.cff) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Indicate changes and retain the release version and plan IDs for reproducible comparisons. [Terms](LICENSE.md) · [Report an error](https://esimtotrip.com/contact).
 

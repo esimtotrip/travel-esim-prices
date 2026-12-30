@@ -19,6 +19,10 @@ SOURCE = 'https://esimtotrip.com/data'
 CC = 'https://creativecommons.org/licenses/by/4.0/'
 REPO = 'https://github.com/esimtotrip/travel-esim-prices'
 TITLE = 'Travel eSIM retail prices by destination from eSIMtoTrip'
+# Snapshot version -> (Zenodo publication date, record ID for this version).
+PUBLISHED = {
+    '2026.12.30-083102': ('2026-12-30', '25793458'),
+}
 FILES = ['data/esim-prices.' + ext for ext in ('json', 'csv', 'xlsx')]
 FIELDS = ('destination scope data_type data_mb data_gb days billing_unit price_rub total_rub '
           'price_per_gb_rub min_days max_days daily_high_speed_gb reduced_mbps coverage_codes '
@@ -175,11 +179,24 @@ repository-artifact: "{REPO}"
     return version, summary.encode(), cff.encode(), metadata
 
 
+def github_citation(version, cff):
+    # A DOI is assigned after deposit. Keep the original Zenodo ZIP reproducible.
+    if version not in PUBLISHED:
+        return cff
+    date, record = PUBLISHED[version]
+    return cff + (
+        f'date-released: "{date}"\n'
+        f'doi: "10.5281/zenodo.{record}"\n'
+        f'repository: "https://zenodo.org/records/{record}"\n'
+    ).encode()
+
+
 def release(mode):
     files = download() if mode=='refresh' else {key:(ROOT/key).read_bytes() for key in FILES}
     data = check(files)
     version, summary, cff, meta = documents(data)
-    docs={'SHA256SUMS':checksums(files),'SNAPSHOT.md':summary,'CITATION.cff':cff}
+    docs={'SHA256SUMS':checksums(files),'SNAPSHOT.md':summary,
+          'CITATION.cff':github_citation(version, cff)}
     if mode=='refresh':
         for key, body in {**files,**docs}.items():
             (ROOT/key).write_bytes(body)

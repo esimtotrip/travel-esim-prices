@@ -9,3 +9,6 @@ version: "2026.12.30-083102"
 license: CC-BY-4.0
 url: "https://esimtotrip.com/data"
 repository-artifact: "https://github.com/esimtotrip/travel-esim-prices"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25793458"
+repository: "https://zenodo.org/records/25793458"
