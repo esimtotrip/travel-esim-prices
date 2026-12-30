@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the snapshot version, eSIMtoTrip and the original dataset URL."
+type: dataset
+title: "Travel eSIM retail prices by destination from eSIMtoTrip"
+authors:
+  - name: "eSIMtoTrip"
+    website: "https://esimtotrip.com/"
+version: "2026.12.30-083102"
+license: CC-BY-4.0
+url: "https://esimtotrip.com/data"
+repository-artifact: "https://github.com/esimtotrip/travel-esim-prices"

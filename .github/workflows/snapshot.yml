@@ -1,0 +1,27 @@
+name: Prepare a verified retail price snapshot
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 1 * *'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 scripts/release.py refresh
+      - run: python3 scripts/release.py check
+      - uses: actions/upload-artifact@v7
+        with:
+          name: esimtotrip-prices-${{ github.run_id }}
+          if-no-files-found: error
+          path: |
+            data/
+            CITATION.cff
+            SHA256SUMS
+            SNAPSHOT.md
+            dist/
