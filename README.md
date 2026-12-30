@@ -4,6 +4,8 @@
 
 [Срез за 30 декабря 2026 года на Zenodo](https://zenodo.org/records/25793458) · [DOI 10.5281/zenodo.25793458](https://doi.org/10.5281/zenodo.25793458)
 
+Цены за 30 декабря 2026 года · [Hugging Face](https://huggingface.co/datasets/esimtotrip/travel-esim-prices) · [Kaggle](https://www.kaggle.com/datasets/esimtotrip/travel-esim-retail-prices-by-destination)
+
 Одна строка — один доступный тариф eSIMtoTrip. В таблицах собраны розничные цены одного продавца в рублях до применения промокодов и персональных скидок. По ним нельзя судить о средней цене на рынке. Заказы, данные покупателей и закупочные цены в выгрузку не входят.
 
 | Формат | В этом выпуске | Текущая выгрузка на сайте |

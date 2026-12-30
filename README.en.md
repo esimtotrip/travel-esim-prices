@@ -4,6 +4,8 @@
 
 [30 December 2026 snapshot on Zenodo](https://zenodo.org/records/25793458) · [DOI 10.5281/zenodo.25793458](https://doi.org/10.5281/zenodo.25793458)
 
+30 December 2026 prices · [Hugging Face](https://huggingface.co/datasets/esimtotrip/travel-esim-prices) · [Kaggle](https://www.kaggle.com/datasets/esimtotrip/travel-esim-retail-prices-by-destination)
+
 Each row describes one available travel eSIM sold by eSIMtoTrip. Prices are in Russian rubles before coupons and personal discounts. This is a single retailer’s catalogue. It does not measure the wider market. The dataset excludes orders, customer records and wholesale costs.
 
 | Format | This release | Current feed |
