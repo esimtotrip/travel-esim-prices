@@ -24,6 +24,12 @@ To compare 5 GB plans valid for 30 days, filter for `data_type = fixed`, `data_g
 
 For daily billing, multiply `price_rub` by a valid number of days. The total in the table uses the default duration. Unlimited plans have no per-GB price.
 
+## Related datasets
+
+To check whether a plan covers a trip, use the [mobile data consumption scenarios](https://doi.org/10.5281/zenodo.25793377). Compare the scenario’s `required_mb` with the plan’s `data_mb` in megabytes.
+
+[Order and top-up statistics](https://doi.org/10.5281/zenodo.25804935) show which plans customers chose and how long eSIM delivery took. [Tables and code on GitHub](https://github.com/esimtotrip/travel-esim-orders) · [Live statistics](https://esimtotrip.com/data#statistics).
+
 ## Citation and reuse
 
 > eSIMtoTrip (2026). [Travel eSIM retail prices by destination from eSIMtoTrip](https://esimtotrip.com/data) (Version 2026.12.30-083102) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25793458>
